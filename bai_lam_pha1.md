@@ -3,9 +3,9 @@
 - **Mã đề:** 09
 - **Họ tên: Vũ Đức Hoàng**
 - **Lớp: CNTT03**
-- **Link repository:**
+- **Link repository:[github.com/vuduchoang316-creator/CNTT03_CTDC-GT_H01](https://github.com/vuduchoang316-creator/CNTT03_CTDC-GT_H01)**
 - **Hệ điều hành (Windows/macOS):Windows **
-- **Phiên bản Python (gõ `python --version`):**
+- **Phiên bản Python (gõ `python --version`):Python 3.11.9**
 
 ## 4.1. Phân tích độ phức tạp
 
@@ -45,7 +45,7 @@
 ### b) Mã làm hàm la_doi_xung lỗi
 
 ```text
-if len(ma) == 1 
+if len(ma) == 1
 ```
 
 ### b) Tên lỗi Python báo
