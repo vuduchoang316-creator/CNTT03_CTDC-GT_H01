@@ -5,7 +5,8 @@
 - **Lớp:CNTT03**
 - **Link repository:[github.com/vuduchoang316-creator/CNTT03_CTDC-GT_H01](https://github.com/vuduchoang316-creator/CNTT03_CTDC-GT_H01)**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): ChatGPT**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:[chatgpt.com/s/t_6b29e3ebe9b08191aea898c73d39ea39](https://chatgpt.com/s/t_6b29e3ebe9b08191aea898c73d39ea39)**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:[chatgpt.com/s/t_6b29e3ebe9b08191aea898c73d39ea39
+  ](https://chatgpt.com/s/t_6b29e3ebe9b08191aea898c73d39ea39)[chatgpt.com/s/t_6b29e63a410081918abfe74439dc2e8f](https://chatgpt.com/s/t_6b29e63a410081918abfe74439dc2e8f)**
 
 ## 4.6. Khách tiêm rời hàng chờ
 
